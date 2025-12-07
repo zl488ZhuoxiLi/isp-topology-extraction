@@ -167,7 +167,7 @@ After running the pipeline, you'll get:
 - `pipeline_results.png` - Sample predictions
 - `inference_result.png` - Inference visualization
 
-## 🧪 Using Your Own Data
+## 🧪 Using our Own Data
 
 ### Option 1: Real Images with Manual Annotation
 
@@ -349,22 +349,4 @@ Contributions welcome! Areas for improvement:
 
 MIT License - feel free to use in your projects!
 
-## 💡 Tips for Best Results
 
-1. **Data Quality**: More diverse training data = better generalization
-2. **Augmentation**: Enable augmentation during training (already included)
-3. **Fine-tuning**: Start with synthetic data, then fine-tune on real data
-4. **Hyperparameters**: Tune based on your specific graph characteristics
-5. **Ensemble**: Train multiple models and ensemble predictions for robustness
-
-## 🆘 Need Help?
-
-- Check existing issues in the repository
-- Create a new issue with:
-  - Sample input image
-  - Expected vs actual output
-  - Error messages/logs
-
----
-
-**Built with ❤️ for the computer vision and graph analysis community**
