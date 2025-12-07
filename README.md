@@ -1,6 +1,6 @@
-# Network Topology Geographic Mapper
+# ECE-558-NETWORK-TOPOLOGY-EXTRACTION
 
-Converts network topology node pixel coordinates to real-world geographic coordinates and generates interactive visualizations.
+Network Topology Geographic Mapper - Converts network topology node pixel coordinates to real-world geographic coordinates and generates interactive visualizations.
 
 ## Overview
 
@@ -71,7 +71,7 @@ topology_mapping/
 ├── data/
 │   ├── nodes.csv              # Node pixel coordinates
 │   ├── edges.csv              # Network connections
-│   └── test.png               # Source topology map
+│   └── basemap.png            # Source topology map
 └── outputs/
     ├── node_coordinates.csv   # Output coordinates
     └── result_map.html        # Interactive map
