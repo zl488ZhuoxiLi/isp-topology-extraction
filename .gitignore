@@ -41,6 +41,24 @@ ENV/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# PyTorch / ML model weights (can be large — re-train locally)
+*.pth
+*.pt
+*.pkl
+*.h5
+*.ckpt
+
+# Large datasets and generated data
+data/
+datasets/
+*.npy
+*.npz
+
+# Training outputs / logs
+runs/
+wandb/
+lightning_logs/
+
 # Output files
 topology_mapping/outputs/*.csv
 topology_mapping/outputs/*.html
